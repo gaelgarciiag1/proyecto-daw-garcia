@@ -2,8 +2,8 @@
 
 **Proyecto:** plataforma web de entrenamiento antiphishing con API REST.  
 **Autor:** Gael García · **Ciclo:** DAW 2.º, 2026-2027 · **H2:** 21-01-2027.  
-**Versión documental:** semana 3 (26-11 a 03-12-2026).  
-**Estado:** propuesta de diseño de semana 3 (apartados 1 a 4 y 8.1 completos). No presupone que los componentes o pruebas ya estén implementados.
+**Versión documental:** 2026-12-03.  
+**Estado:** propuesta de diseño; no presupone que los componentes, endpoints, pruebas o métricas ya estén implementados. Se han integrado las plantillas de las semanas 3 y 4 en **un único documento**.
 
 ## 1. Información recopilada (CE 2a)
 
@@ -78,15 +78,56 @@ Se comparan dos alternativas completas. El sistema será un proyecto académico 
 
 ## 5. Recursos (CE 2e)
 
-*Semana del 3-dic. Recursos materiales y personales, con cantidades.*
+Se desglosan todos los recursos necesarios para **desarrollar el prototipo en local**. Los recursos ya disponibles se contabilizan con coste incremental 0 €, no como recursos sin valor.
+
+| Recurso | Tipo (personal / material) | Cantidad | Para qué parte |
+|---|---|---|---|
+| Trabajo del estudiante | personal | 60 horas (plan estimado) | Análisis, diseño, backend, frontend, pruebas y documentación |
+| Ordenador personal ya disponible | material | 1 | Desarrollo, pruebas y almacenamiento local |
+| Conexión a Internet ya disponible | material | 1 | Consulta de documentación y GitHub |
+| Visual Studio Code o IDE equivalente gratuito | material (software) | 1 | Edición y depuración |
+| Java 21 / JDK de distribución abierta | material (software) | 1 | Backend |
+| Spring Boot | material (software) | 1 | API REST |
+| PostgreSQL | material (software) | 1 | Persistencia |
+| Git y GitHub Free | material (software/servicio) | 1 | Repositorio y control de versiones |
+| Navegador y herramienta de peticiones HTTP | material (software) | 1 | Pruebas funcionales |
+| Almacenamiento local para copias | material | 1 (en equipo existente) | Respaldo de documentación y datos ficticios |
+
+No se incluyen aquí un servidor de producción, dominio de Internet ni suscripciones externas, pues su contratación aún no se ha decidido.
 
 ## 6. Presupuesto (CE 2f)
 
-*Semana del 3-dic. Presupuesto desglosado y coherente con los recursos.*
+**Criterio contable:** presupuesto **económico orientativo** de trabajo propio y **desembolso de caja real**. La hora de trabajo se valora de manera hipotética en 10 € para mostrar el esfuerzo del proyecto; **no es un salario, una tarifa de mercado comprobada ni dinero que se vaya a pagar**. Para equipo, conexión y software ya disponibles, el coste adicional presupuestado es 0 €. La ausencia de gastos nuevos no elimina su valor o posibles costes futuros.
+
+| Concepto | Cantidad | Precio por unidad | Total | Enlace del precio, fecha y estado (`leído` / `sin leer`) |
+|---|---|---|---|---|
+| Trabajo personal (valoración hipotética, no pagada) | 60 h | 10 €/h | 600 € | **Estimación propia**, no precio externo; 2026-12-03 |
+| Ordenador personal existente | 1 | 0 € incremental | 0 € | **Recurso propio existente**, sin compra nueva; 2026-12-03 |
+| Conexión a Internet existente | 1 | 0 € incremental | 0 € | **Conexión existente**, sin contrato nuevo; 2026-12-03 |
+| IDE gratuito | 1 | 0 € | 0 € | [VS Code](https://code.visualstudio.com/), 2026-12-03, leído |
+| JDK abierto | 1 | 0 € | 0 € | [Eclipse Temurin](https://adoptium.net/), 2026-12-03, leído |
+| Spring Boot | 1 | 0 € licencia | 0 € | [Spring Boot](https://spring.io/projects/spring-boot), 2026-12-03, leído |
+| PostgreSQL | 1 | 0 € licencia | 0 € | [PostgreSQL](https://www.postgresql.org/about/), 2026-12-03, leído |
+| Git + GitHub Free | 1 | 0 € para el alcance previsto | 0 € | [GitHub Pricing](https://github.com/pricing), 2026-12-03, leído |
+| Navegador y herramienta HTTP gratuita | 1 | 0 € | 0 € | [Bruno API Client](https://www.usebruno.com/), 2026-12-03, leído |
+| Copias en almacenamiento local existente | 1 | 0 € incremental | 0 € | **Recurso propio existente**; 2026-12-03 |
+| **Total económico estimado** | | | **600 €** | Incluye 600 € de trabajo no remunerado |
+| **Gasto en efectivo previsto para arrancar** | | | **0 €** | No incluye alojamiento externo eventual |
+
+El presupuesto se actualizará si el estudiante necesita comprar equipo o contratar servicios. El tiempo real se consignará en `docs/registro-tutoria.md`, no se dará por ejecutado el estimado.
 
 ## 7. Financiación (CE 2g)
 
-*Semana del 3-dic. Cuánto dinero hace falta para empezar y de dónde sale.*
+**Dinero necesario para empezar:** **0 € de desembolso nuevo**, porque se utilizarán recursos disponibles y software sin coste de licencia en el alcance académico. **Valor económico estimado de la dedicación:** 600 € (aportación personal no monetaria).
+
+| Origen del dinero o aportación | Cantidad | Condiciones |
+|---|---|---|
+| Aportación personal en tiempo de trabajo | 600 € de valoración no monetaria | 60 horas planificadas a 10 €/h teóricos; no se recibe ni se paga dinero |
+| Equipo, conexión y almacenamiento ya disponibles | 0 € de desembolso adicional | Uso de recursos existentes; no hay compra nueva prevista |
+| Capital externo, créditos o subvenciones | 0 € | No se solicitan ni se consideran garantizados |
+| **Financiación monetaria necesaria al inicio** | **0 €** | Sin contratación de hosting externo en esta fase |
+
+**Aclaración:** los 600 € son una estimación del trabajo realizado por el propio estudiante, **no una subvención ni financiación bancaria**. Si se publica una versión real, deberán investigarse precios de alojamiento y condiciones legales antes de rehacer este apartado.
 
 ## 8. Documentación de diseño (CE 2h)
 
@@ -103,8 +144,117 @@ flowchart LR
 
 ### 8.2 Partes de la aplicación, datos e interfaz
 
-*Semana del 3-dic.*
+#### 8.2.1 Partes de la aplicación
+
+```mermaid
+flowchart LR
+    U["Usuario o administrador"] --> N["Navegador: HTML + CSS + JavaScript"]
+    N -->|"HTTP / JSON"| C["API REST: controladores Spring Boot"]
+    C --> S["Servicios: validación, simulaciones y puntuación"]
+    S --> A["Autenticación y autorización"]
+    S --> R["Repositorios de persistencia"]
+    R --> B[("PostgreSQL")]
+```
+
+**Cómo leerlo:** la interfaz realiza solicitudes HTTP y la API decide qué puede hacer cada usuario. Los servicios aplican reglas y permisos y guardan datos mediante repositorios. **La verificación de permisos y la puntuación se hacen en el servidor**, no solo en el navegador.
+
+**Contrato REST propuesto (rutas orientativas, no endpoints ya desarrollados):**
+
+| Método y ruta propuesta | Función | Acceso |
+|---|---|---|
+| `POST /api/auth/register` | Crear usuario de prueba | Público |
+| `POST /api/auth/login` | Iniciar sesión | Público |
+| `POST /api/auth/logout` | Cerrar sesión | Autenticado |
+| `GET /api/me` | Consultar perfil propio | Usuario |
+| `DELETE /api/me` | Eliminar cuenta y resultados propios | Usuario |
+| `GET /api/simulaciones?tipo=&nivel=` | Listar simulaciones sin revelar la solución | Usuario |
+| `GET /api/simulaciones/{id}` | Ver escenario ficticio sin respuesta correcta | Usuario |
+| `POST /api/respuestas` | Registrar una respuesta y devolver corrección/puntos | Usuario |
+| `GET /api/me/estadisticas` | Consultar estadísticas propias | Usuario |
+| `POST /api/admin/simulaciones` | Crear simulación | Administrador |
+| `PUT /api/admin/simulaciones/{id}` | Modificar simulación | Administrador |
+| `DELETE /api/admin/simulaciones/{id}` | Eliminar simulación | Administrador |
+
+**Regla de puntuación:** una única respuesta computable por pareja usuario-simulación, con restricción de unicidad en la base de datos y comprobación transaccional en backend. Una respuesta correcta suma 10 puntos, incorrecta 0; reintentos no duplican puntuación. La información sobre legitimidad y señales explicativas solo se revela cuando se registra o consulta el resultado autorizado.
+
+#### 8.2.2 Datos
+
+```mermaid
+erDiagram
+    USUARIO ||--o{ RESPUESTA : "realiza"
+    SIMULACION ||--o{ RESPUESTA : "recibe"
+    USUARIO {
+        int id PK
+        string email UK
+        string password_hash
+        string rol
+        datetime creado_en
+    }
+    SIMULACION {
+        int id PK
+        string tipo
+        string nivel
+        string titulo
+        text contenido_ficticio
+        boolean es_fraude
+        text explicacion
+    }
+    RESPUESTA {
+        int id PK
+        int usuario_id FK
+        int simulacion_id FK
+        boolean marcado_como_fraude
+        boolean acertada
+        int puntos
+        datetime respondida_en
+    }
+```
+
+**Cómo leerlo:** una persona puede realizar muchas respuestas y una simulación puede recibir respuestas de distintas personas. Cada respuesta pertenece a un usuario y a una simulación. El correo se usa para la autenticación, la contraseña **no se almacena en texto plano** y el rol distingue usuario/administrador.
+
+**Restricciones previstas:** `USUARIO.email` único; pareja `(usuario_id, simulacion_id)` única en `RESPUESTA`; cascada o borrado controlado de respuestas al eliminar usuario; validación de `tipo` (correo/SMS/web) y `nivel` (fácil/medio/difícil). Los datos de ejemplos serán ficticios. El perfil calcula los totales a partir de respuestas existentes, evitando duplicar datos derivados.
+
+#### 8.2.3 Interfaz
+
+| Pantalla | Quién la usa | Qué se ve y qué se puede hacer | Requisitos |
+|---|---|---|---|
+| Inicio y acceso | Visitante | Descripción, registro e inicio de sesión | RF-01, RNF-04, RNF-05 |
+| Catálogo | Usuario | Selección por tipo de simulación y dificultad | RF-02, RF-05 |
+| Ejercicio | Usuario | Mensaje o página ficticia y dos opciones de clasificación | RF-02, RF-03, RNF-06 |
+| Resultado | Usuario | Acierto/error y explicación de las señales | RF-04, RF-06 |
+| Perfil y progreso | Usuario | Puntos, aciertos, errores y porcentaje; eliminación de cuenta | RF-07, RF-11 |
+| Administración | Administrador | Alta, listado, edición y baja de simulaciones | RF-08, RNF-03 |
+
+```mermaid
+flowchart LR
+    I["Inicio"] -->|"Registro o acceso"| L["Sesión iniciada"]
+    L --> C["Catálogo"]
+    C -->|"Elegir tipo y nivel"| E["Ejercicio"]
+    E -->|"Clasificar mensaje"| R["Resultado explicado"]
+    R -->|"Otro ejercicio"| C
+    L --> P["Perfil y estadísticas"]
+    P --> C
+    L -->|"Solo rol administrador"| A["Gestión de simulaciones"]
+```
+
+**Cómo leerlo:** la persona inicia sesión, selecciona una simulación, responde y recibe la explicación; puede repetir con otra simulación o mirar sus estadísticas. Las funciones de administración se muestran solo a perfiles autorizados **y se protegen también en el backend**.
+
+**Criterios visuales previstos:** diseño adaptado a 360 y 1280 píxeles sin desplazamiento horizontal, estructura semántica y formularios con etiquetas, manejo por teclado, mensajes de error comprensibles y contraste revisado con herramientas de accesibilidad.
 
 ## 9. Calidad a controlar (CE 2i)
 
-*Semana del 3-dic. Aspectos de calidad (accesibilidad, rendimiento, seguridad...) con su umbral.*
+Los siguientes son **umbrales para aceptar el prototipo**, no mediciones realizadas. Se relacionan con el análisis inicial y se comprobarán cuando exista código.
+
+| Aspecto | Umbral | Cómo lo voy a medir |
+|---|---|---|
+| Rendimiento (RNF-01) | Al menos 95 de 100 consultas de lectura resuelven en **≤ 2 s** con 10 usuarios concurrentes en el entorno local | Prueba de carga documentada, anotando hardware y tiempos |
+| Autenticación (RNF-02) | **0** contraseñas en texto plano; hash seguro con sal. En publicación, HTTPS obligatorio | Inspeccionar base de datos con usuarios ficticios, verificar configuración de hash y URL HTTPS |
+| Autorización (RNF-03) | **0** accesos permitidos a datos ajenos o rutas de administración sin permiso | Pruebas negativas: 401 si falta sesión y 403 si no hay rol; comprobar propiedad de resultados |
+| Adaptación móvil (RNF-04) | **0** pantallas principales con desplazamiento horizontal a 360 y 1280 px | Herramientas de desarrollador de navegador |
+| Accesibilidad (RNF-05) | Todas las tareas principales operables solo con teclado y todos los campos con etiqueta accesible | Recorrido Tab/Enter, revisión manual y comprobación automática complementaria |
+| Seguridad educativa (RNF-06) | **0** correos/SMS enviados; **0** enlaces activos fraudulentos y **0** formularios para recoger claves reales de terceros | Revisión de simulaciones, tráfico saliente y controles del contenido |
+| Corrección de resultados (RF-06 y RF-07) | 2 aciertos y 1 error producen 20 puntos, 3 respuestas y 66,67 % de aciertos; reenvío no suma puntos | Test automatizado y consulta de estadísticas |
+| Persistencia (RF-10) | Los datos ficticios permanecen después de reiniciar la API | Crear datos de prueba, reiniciar y consultar la base |
+| Trazabilidad de cambios | Todos los cambios importantes documentados mediante commit/PR; sin secretos | Revisar historial, PR y lista de privacidad antes de publicar |
+
+**Estado de comprobación:** pendiente de implementar y ejecutar pruebas. Sus resultados y evidencias se añadirán en el hito de desarrollo/pruebas; no se marcarán como superados antes de medirlos.
