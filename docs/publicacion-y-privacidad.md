@@ -41,6 +41,16 @@ Para una entrevista conviene tu **nombre real**. Si prefieres no exponerlo, usa 
 
 | Pregunta | Mi respuesta |
 |---|---|
-| ¿Nombre real o alias? | [RELLENAR] |
-| ¿Repositorio público o privado hasta la defensa (excepción)? | [RELLENAR] |
-| ¿Dónde se guarda mi seguimiento? | [RELLENAR] |
+| ¿Nombre real o alias? | **Pendiente de ratificación del autor.** Los documentos previos están firmados Gael García; decidir si mantener ese nombre visible en GitHub. |
+| ¿Repositorio público o privado hasta la defensa (excepción)? | **Por verificar en GitHub.** La documentación del curso parte de un repositorio público. |
+| ¿Dónde se guarda mi seguimiento? | El registro **técnico** en `docs/registro-tutoria.md`; evaluación y seguimiento personal exclusivamente por aula virtual o medio privado indicado por el tutor. |
+
+## 6. Aplicación a PhishLab (propuesta)
+
+- Crear únicamente usuarios de prueba ficticios durante el desarrollo.
+- No subir bases de datos con credenciales, correos reales, tokens ni contraseñas.
+- No incluir enlaces activos a páginas maliciosas, datos de campañas reales o formularios que pidan credenciales de terceros.
+- Revisar los archivos de simulaciones para evitar marcas reales o datos de terceros sin licencia o necesidad.
+- Antes de habilitar registro de usuarios reales en Internet, resolver aviso de privacidad, base jurídica, seguridad, ejercicio de derechos y documentación correspondiente.
+
+**La lista de comprobación anterior no se marca hasta hacer las verificaciones personalmente.**
