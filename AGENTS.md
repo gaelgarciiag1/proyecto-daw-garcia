@@ -4,7 +4,9 @@ Reglas de este proyecto para cualquier agente de OpenCode. Versión: 0.1.0.
 
 ## Proyecto
 
-[Nombre de tu proyecto]: [una frase de qué es y para quién]. *(Rellénalo tú.)*
+**PhishLab**: plataforma web educativa que permite a usuarios practicar la detección de phishing, smishing y páginas fraudulentas mediante simulaciones ficticias. Proyecto intermodular DAW 2026-2027.
+
+**Decisión de diseño propuesta (pendiente de validación personal):** Java 21 + Spring Boot, HTML/CSS/JavaScript y PostgreSQL. Requisitos detallados en `docs/01-analisis.md`. Diseño en `docs/02-diseno.md`.
 
 ## Reglas
 
@@ -19,7 +21,7 @@ Reglas de este proyecto para cualquier agente de OpenCode. Versión: 0.1.0.
 
 ## Dónde está cada cosa
 
-- `docs/00-documentoInicio.md`, `docs/01-analisis.md`, `docs/01b-sota.md`: documentación del proyecto.
+- `docs/00-documentoInicio.md`, `docs/01-analisis.md`, `docs/01b-sota.md`, `docs/02-diseno.md`: documentación del proyecto.
 - `.opencode/`: agentes, skills y comandos, con versión (ver `.opencode/README.md`, `MANIFIESTO.md` y `CHANGELOG.md`).
 - `opencode.jsonc`: permisos, modelo y agente por defecto.
 - `asistenciaIA/`: bitácora del trabajo de los agentes, esquema de agentes de cada momento, documentación y diagramas. **Todo uso de IA se anota ahí.**

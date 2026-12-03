@@ -1,88 +1,91 @@
 # 00 · Documento de inicio del proyecto
 
-> **Plantilla.** Se rellena durante el **ciclo 1 (16-19 nov)** y el tutor la revisa el jueves 19. Es breve: una página. Si algo no lo sabes todavía, escribe «pendiente» y por qué. Borra las notas en cursiva al rellenar.
->
-> **No escribas datos personales sensibles** (teléfono, dirección, DNI) ni tu correo personal. Tu repositorio es público.
+**Proyecto:** PhishLab — plataforma de aprendizaje antiphishing.  
+**Estado:** propuesta académica; funcionalidades todavía previstas, no implementadas.  
+**Fecha de esta versión:** 2026-12-03.
 
 ## 1. Datos del alumno/a
 
-| | |
+| Dato | Valor |
 |---|---|
-| **Nombre** (real o alias, como prefieras) | |
-| **Usuario de GitHub** | |
-| **Repositorio del proyecto** | *enlace* |
-| **Ciclo y curso** | DAW, 2.º · curso 2026-27 |
-| **Fecha** | AAAA-MM-DD |
+| Nombre del autor | Gael García |
+| Usuario de GitHub | `gaelgarciiag1` |
+| Repositorio | [proyecto-daw-garcia](https://github.com/gaelgarciiag1/proyecto-daw-garcia) |
+| Ciclo y curso | DAW, 2.º, curso 2026-2027 |
+| Fecha | 2026-12-03 |
 
 ## 2. Nombre del proyecto
 
-*Nombre provisional (puede cambiar). Una frase de qué es.*
+**PhishLab.** Aplicación web educativa y API REST para practicar cómo detectar mensajes de phishing, SMS fraudulentos y páginas web falsas, sin enviar ataques reales.
 
 ## 3. Qué quiero hacer
 
-*Descríbelo con tus palabras, en 5 a 10 líneas: qué es, qué hace y cómo se usaría.*
+Quiero desarrollar una plataforma web en la que una persona pueda registrarse, acceder a simulaciones ficticias de correos, SMS y páginas web, y decidir si cada ejemplo es legítimo o fraudulento. La aplicación explicará por qué una respuesta es correcta o incorrecta, permitirá escoger dificultad y guardará los resultados para consultar el progreso. La información se almacenará en una base de datos a través de una API REST. Un administrador podrá mantener los contenidos de entrenamiento. La primera versión será de uso educativo y trabajará con datos de prueba, sin enviar correos o SMS ni solicitar credenciales reales de terceros.
 
-## 4. Qué problema o necesidad resuelve
+## 4. Problema o necesidad
 
-*¿Qué necesidad real del sector o de un colectivo cubre? ¿Cómo lo sabes (la has visto, hablaste con alguien, hay datos)? Anótalo, se desarrolla en `01-analisis.md`.*
+Muchas personas tienen dificultades para reconocer fraudes digitales. La formación exclusivamente teórica no permite comprobar fácilmente qué señales detecta cada usuario. PhishLab propone ejercicios breves y seguros con explicación inmediata, reforzando los conocimientos mediante práctica. Justificación y fuentes en [`01-analisis.md`](01-analisis.md), apartados 1 y 2.
 
 ## 5. Para quién
 
-*Quién lo usaría (personas usuarias o clientes) y en qué contexto (empresa, asociación, uso personal...).*
+Estudiantes, particulares y personas que quieran mejorar sus hábitos de ciberseguridad. A futuro podría adaptarse a centros educativos o pequeñas empresas; no forma parte del alcance de la primera versión una implantación empresarial real.
 
 ## 6. Funcionalidades principales
 
-*Lista de 3 a 6 cosas que debe hacer. Marca cuáles son imprescindibles para una **primera versión mínima** (la que quieres tener funcionando antes del 31-mar).*
-
-| # | Funcionalidad | ¿Imprescindible? (sí / no) |
+| # | Funcionalidad | ¿Imprescindible para la primera versión? |
 |---|---|---|
-| 1 | | |
+| 1 | Registro, acceso y cierre de sesión | Sí |
+| 2 | Simulaciones de correo electrónico, SMS y páginas web | Sí |
+| 3 | Clasificación legítimo/fraudulento y explicación de las señales | Sí |
+| 4 | Tres niveles de dificultad | Sí |
+| 5 | Puntuación e historial/estadísticas personales | Sí |
+| 6 | Gestión de las simulaciones por un administrador y eliminación de cuenta | Sí |
 
 ## 7. Tecnologías previstas
 
-*Lenguajes, frameworks, base de datos, despliegue... Y cuáles ya conoces y cuáles tendrás que aprender.*
+**Propuesta para validar con el tutor antes de programar:**
 
-| Tecnología | Para qué | Nivel actual (nada / algo / bien) |
+| Tecnología | Para qué | Nivel de partida / necesidad de aprendizaje |
 |---|---|---|
-| | | |
+| HTML5, CSS3 y JavaScript | Interfaz web | Visto en el ciclo; consolidación práctica pendiente |
+| Java 21 y Spring Boot | API REST y lógica de negocio | Java visto en el ciclo; Spring Boot por aprender o afianzar |
+| PostgreSQL y SQL | Almacenamiento persistente | SQL visto en el ciclo; integración pendiente |
+| Git y GitHub | Control de versiones y documentación | Uso inicial ya realizado |
+| Postman o equivalente | Pruebas de API | Por practicar |
 
-## 8. Dónde se integra con los módulos de 2.º
+La decisión comparada y sus riesgos figuran en [`02-diseno.md`](02-diseno.md), apartado 2. Ninguna tecnología implica que el sistema esté ya desarrollado.
 
-*Marca los módulos de 2.º cuyos contenidos usarás de forma real en el proyecto (debe haber **al menos tres**).*
+## 8. Módulos de 2.º en los que se integra
 
-- [ ] Desarrollo web en entorno cliente (0612)
-- [ ] Desarrollo web en entorno servidor (0613)
-- [ ] Despliegue de aplicaciones web (0614)
-- [ ] Diseño de interfaces web (0615)
+- [x] Desarrollo web en entorno cliente (0612): pantallas e interacción JavaScript.
+- [x] Desarrollo web en entorno servidor (0613): API, validación y persistencia.
+- [x] Despliegue de aplicaciones web (0614): publicación, configuración y comprobaciones de seguridad.
+- [x] Diseño de interfaces web (0615): accesibilidad, adaptación móvil y navegación.
 
 ## 9. Datos y empresas
 
-- ¿El proyecto parte de una **empresa** (por ejemplo, de tus prácticas)? **Sí / No**. Si es sí: ¿tienes su **autorización escrita** para usar información suya? **Sí / No / En trámite**. Se plantea como un encargo simulado.
-- ¿Usará **datos personales reales**? **Debe ser que no**: usa datos de ejemplo.
+Proyecto académico individual, no encargado por una empresa. No se utilizarán datos de terceros ni material confidencial de prácticas; para desarrollo y pruebas se emplearán cuentas y mensajes ficticios. Un despliegue público con usuarios reales requeriría resolver previamente los aspectos legales y de privacidad.
 
 ## 10. Riesgos y dudas iniciales
 
-*Lo que más te preocupa o no tienes claro (tiempo, tecnología, alcance...).*
+Alcance demasiado amplio, tiempo limitado, aprendizaje de autenticación segura, diseño de simulaciones no peligrosas y necesidad de comprobar con pruebas que la API protege los datos de otros usuarios. Se limitará la versión inicial a las funciones de la tabla anterior.
 
 ## 11. Qué espero aprender
 
-*Una o dos frases.*
+Diseñar e implementar una API REST completa, aplicar seguridad básica en una plataforma educativa y conectar frontend, backend y base de datos dentro de un mismo proyecto.
 
 ---
 
 ## Aprobación del tutor
 
-*Esta parte la rellena el tutor.*
+*Este apartado corresponde exclusivamente al tutor; no se marca por adelantado.*
 
 | Criterio mínimo | Cumple |
 |---|---|
 | Necesidad real y documentada | ☐ |
-| Alcance abordable en el tiempo disponible | ☐ |
-| Integra contenidos de al menos tres módulos de 2.º | ☐ |
-| No usa datos personales reales | ☐ |
+| Alcance abordable | ☐ |
+| Integra al menos tres módulos de 2.º | ☐ |
+| No utiliza datos personales reales de prueba | ☐ |
 
-**Estado:** ☐ Aprobada · ☐ Aprobada con cambios · ☐ Necesita rehacerse
-
-**Fecha:** 
-
-**Comentarios del tutor:**
+**Estado:** ☐ Aprobada · ☐ Aprobada con cambios · ☐ Necesita rehacerse  
+**Fecha y comentarios:** pendiente de revisión del tutor.
